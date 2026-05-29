@@ -1,6 +1,5 @@
 # ⏳ Tempo
 
-## 🚀 Como começar
 
 Siga estas instruções para configurar e executar o projeto localmente.
 
